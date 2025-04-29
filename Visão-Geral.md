@@ -1,6 +1,8 @@
 # 📖 Visão Geral
 O sistema do **m-Gym** seguirá o padrão arquitetural em camadas, adotando uma organização que separa claramente a **Visualização**, a **Lógica** e os **Dados**, além da adição de uma camada dedicada à comunicação com **Serviços Externos** (Padrão Microservices: decomposição de funcionalidades complexas em serviços menores, permitindo escalabilidade e manutenção modular.)
 
+![camadas](https://github.com/user-attachments/assets/3ae30f73-7e03-4238-88a7-dc58b90d5d23)
+
 ## 🔹 Camada 1: Visualização / Apresentação
 A camada de visualização representa a interface com a qual os usuários irão interagir.
  Ela é responsável por:
