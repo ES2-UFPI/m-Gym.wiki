@@ -1,5 +1,8 @@
 # 🏋️‍♂️ m-Gym
 
+## Projeto de Software - Arquitetura do Software
+Nesta página estão contidas informações sobre a arquitetura do **m-Gym**.
+
 ## Introdução
 m-Gym é uma plataforma social fitness que conecta usuários através de desafios físicos, registro de atividades e rankings de desempenho.
 A proposta é incentivar hábitos saudáveis de maneira gamificada e colaborativa.
