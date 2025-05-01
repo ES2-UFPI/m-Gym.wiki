@@ -2,7 +2,7 @@
 
 ![detalhamento_dos_mod](https://github.com/user-attachments/assets/8da53c8c-71fa-4488-8285-bd12d86955c6)
 
-# Módulo de Controle de Usuários
+# Controle de Usuários
 
 Responsabilidades:
 
@@ -37,7 +37,7 @@ Padrões de Projeto Utilizado:
 * Factory Method (para instanciar diferentes tipos de desafio com regras distintas).
 
 
-# Módulo de Gerenciamento de Desafios
+# Gerenciamento de Desafios
 Responsável pela criação e administração dos desafios de treino e metas físicas.
 
 Funcionalidades:
@@ -70,8 +70,35 @@ Padrões de Projeto Utilizado:
 
 
 # Gestão de Atividades
- Valida atividades registradas, calcula a pontuação correspondente e atualiza rankings.
- Padrão utilizado: Template Method (estrutura de validação e atribuição de pontuação).
+ Coordena o registro das atividades físicas do usuário e aplica as regras de pontuação definidas no desafio ativo.
+
+Funcionalidades:
+
+* Registro de treinos (tipo, duração, foto, descrição)
+
+* Validação de atividade
+
+* Atribuição de pontos conforme as regras do desafio
+
+* Atualização do ranking
+
+Interfaces:
+
+* Formulário de registro de atividade
+
+* Visualização do histórico de treinos
+
+* Feedback de pontuação
+
+Integrações:
+
+* Gerenciamento de Desafios (para aplicar as regras)
+
+* Sistema de Notificações (para alertar usuário sobre pontuação obtida)
+
+Padrões de Projeto Utilizados:
+
+* Template Method: define o fluxo base de registro de atividade, com validações, associação ao desafio e atualização de ranking.
 
 
 # Sistema de Mensagens
