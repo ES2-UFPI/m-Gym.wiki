@@ -125,3 +125,39 @@ Padrões de Projeto Utilizados:
 
 * Observer: escuta eventos disparados por outros módulos e envia notificações automaticamente com base nos gatilhos registrados.
 
+# Serviços Externos
+
+Centraliza a comunicação com serviços externos e funcionalidades de troca de mensagens entre usuários.
+
+Funcionalidades:
+
+* Envio de mensagens entre participantes de desafios
+
+* Recebimento e exibição de mensagens agrupadas por grupo
+
+* Notificações internas e push sobre mensagens e eventos relevantes
+
+* Integração com serviços de terceiros (ex: Firebase)
+
+ Interfaces:
+
+* Tela de chat por desafio
+
+* Tela de notificações recentes
+
+* Badges visuais nos ícones dos módulos relevantes
+
+ Integrações:
+
+* Firebase Cloud Messaging (FCM): para notificações push
+
+* Servidor de e-mail externo (opcional)
+
+* Controle de Usuário (identificação de remetente)
+
+* Gestão de Desafios (para agrupamento por grupo)
+
+ Padrões de Projeto Utilizado:
+
+* Adapter: padroniza chamadas para APIs externas (Firebase, SMTP, etc.).
+
