@@ -1,6 +1,5 @@
 # Módulos
-
-![detalhamento_dos_mod](https://github.com/user-attachments/assets/8da53c8c-71fa-4488-8285-bd12d86955c6)
+![detalhamento_dos_mod](https://github.com/user-attachments/assets/13d66796-95d0-48b9-9a7e-c3c0b818a9b8)
 
 # Controle de Usuários
 
