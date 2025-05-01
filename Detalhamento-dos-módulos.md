@@ -100,5 +100,28 @@ Padrões de Projeto Utilizados:
 * Template Method: define o fluxo base de registro de atividade, com validações, associação ao desafio e atualização de ranking.
 
 # Sistema de Notificações
- Gera notificações baseadas em eventos internos (novos desafios, alterações de plano, mensagens recebidas).
- Padrão utilizado: Observer (gatilho automático de notificações).
+
+Gera e entrega notificações relevantes para os usuários sobre eventos do sistema.
+
+Funcionalidades:
+
+* Notificar início ou encerramento de desafios
+
+* Avisar sobre novos planos, atividades registradas e mensagens recebidas
+
+* Suporte a notificações push e internas (in-app)
+
+Interfaces:
+
+* Tela de notificações recentes
+
+* Badges visuais nos ícones dos módulos relevantes
+
+Integrações:
+
+* Todos os outros módulos para disparo de eventos
+
+Padrões de Projeto Utilizados:
+
+* Observer: escuta eventos disparados por outros módulos e envia notificações automaticamente com base nos gatilhos registrados.
+
