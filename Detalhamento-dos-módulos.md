@@ -100,15 +100,6 @@ Padrões de Projeto Utilizados:
 
 * Template Method: define o fluxo base de registro de atividade, com validações, associação ao desafio e atualização de ranking.
 
-
-# Sistema de Mensagens
- Controla o envio, recebimento e organização das mensagens de grupo.
-
-
 # Sistema de Notificações
  Gera notificações baseadas em eventos internos (novos desafios, alterações de plano, mensagens recebidas).
  Padrão utilizado: Observer (gatilho automático de notificações).
-
-
-# Gestão de Planos de Treino
- Gerencia a escolha, ativação e progresso dos planos de treino do usuário.
