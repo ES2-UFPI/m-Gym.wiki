@@ -32,16 +32,41 @@ Integrações:
 
 * Sistema de envio de e-mails para recuperação de senha
 
-* Mecanismo de autenticação com geração de tokens JWT
-
 Padrões de Projeto Utilizado: 
 
 * Factory Method (para instanciar diferentes tipos de desafio com regras distintas).
 
 
-# Gerenciamento de Desafios
- Coordena a criação de novos desafios, inscrições, regras de pontuação e encerramento de desafios.
- Padrão utilizado: Factory Method (para instanciar diferentes tipos de desafio com regras distintas).
+# Módulo de Gerenciamento de Desafios
+Responsável pela criação e administração dos desafios de treino e metas físicas.
+
+Funcionalidades:
+
+* Criar novos desafios com regras e duração específicas
+
+* Permitir inscrição de usuários
+
+* Encerrar desafios de forma automática ou manual
+
+* Consultar histórico e ranking por desafio
+
+ Interfaces:
+
+* Formulário de criação de desafio
+
+* Tela de inscrição em desafio
+
+* Tela de detalhes do desafio com ranking
+
+ Integrações:
+
+* Gestão de Atividades (para atribuir pontuações ao desafio)
+
+* Sistema de Notificações (para alertar sobre novos desafios)
+
+Padrões de Projeto Utilizado:
+
+* Factory Method: permite a criação de diferentes tipos de desafios com regras de pontuação distintas (tempo, intensidade, frequência).
 
 
 # Gestão de Atividades
