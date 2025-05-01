@@ -2,9 +2,37 @@
 
 ![detalhamento_dos_mod](https://github.com/user-attachments/assets/8da53c8c-71fa-4488-8285-bd12d86955c6)
 
-# Controle de Usuário
- Responsável pela criação de novos usuários, autenticação segura, edição de perfil e gerenciamento de sessão.
- Padrão utilizado: Singleton (para controle da sessão do usuário logado).
+#Módulo de Controle de Usuários
+Responsabilidades:
+Gerenciar contas de usuários na plataforma, incluindo cadastro, autenticação, recuperação de senha e exclusão de conta.
+
+Funcionalidades:
+
+Cadastro de novos usuários (Aluno, Instrutor, Administrador)
+
+* Autenticação de usuários
+
+* Recuperação de senha
+
+* Exclusão de conta
+
+Interfaces:
+
+* Tela de cadastro com validação de dados pessoais
+
+* Tela de login seguro
+
+* Formulário de recuperação de senha
+
+* Tela de confirmação para exclusão de conta
+
+Integrações:
+
+* Sistema de envio de e-mails para recuperação de senha
+
+* Mecanismo de autenticação com geração de tokens JWT
+
+Padrões de Projeto Utilizado: Factory Method (para instanciar diferentes tipos de desafio com regras distintas).
 
 
 # Gerenciamento de Desafios
