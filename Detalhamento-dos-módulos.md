@@ -20,7 +20,7 @@ Interfaces:
 
 * Tela de cadastro com validação de dados pessoais
 
-* Tela de login seguro
+* Tela de login
 
 * Formulário de recuperação de senha
 
@@ -32,7 +32,9 @@ Integrações:
 
 * Mecanismo de autenticação com geração de tokens JWT
 
-Padrões de Projeto Utilizado: Factory Method (para instanciar diferentes tipos de desafio com regras distintas).
+Padrões de Projeto Utilizado: 
+
+* Factory Method (para instanciar diferentes tipos de desafio com regras distintas).
 
 
 # Gerenciamento de Desafios
