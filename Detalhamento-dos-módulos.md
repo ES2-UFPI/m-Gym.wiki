@@ -10,7 +10,7 @@ Gerenciar contas de usuários na plataforma, incluindo cadastro, autenticação,
 
 Funcionalidades:
 
-Cadastro de novos usuários (Aluno, Instrutor, Administrador)
+* Cadastro de novos usuários (Aluno, Instrutor, Administrador)
 
 * Autenticação de usuários
 
