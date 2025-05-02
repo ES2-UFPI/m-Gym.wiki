@@ -1,4 +1,6 @@
 # Módulos
+O sistema m-Gym é composto por módulos distribuídos entre as camadas da arquitetura. A imagem abaixo representa sua organização principal:
+
 ![detalhamento_dos_mod](https://github.com/user-attachments/assets/13d66796-95d0-48b9-9a7e-c3c0b818a9b8)
 
 # Controle de Usuários
