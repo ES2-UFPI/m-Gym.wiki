@@ -11,6 +11,7 @@ O usuário interage com o sistema através de um **navegador web**, acessando a 
 A interface é fornecida pela aplicação frontend desenvolvida com **Next.js 15 + React + TypeScript**, garantindo uma experiência interativa, responsiva e acessível, com suporte a tema escuro e adaptação para dispositivos móveis.
 
 ---
+![ChatGPT Image 1 de mai  de 2025, 23_11_09](https://github.com/user-attachments/assets/de64e5a2-0818-4fa2-a940-3f6adac08a42)
 
 ### 🔹 Aplicação Frontend (Web)
 Hospedada na **Vercel**, esta aplicação representa a **camada de visualização** do sistema.  
@@ -59,6 +60,8 @@ Esses serviços são acessados de forma segura pela API, que atua como intermedi
 
 ---
 
+
+![ChatGPT Image 1 de mai  de 2025, 23_11_04](https://github.com/user-attachments/assets/3de0876c-949f-4355-b953-ccf67891bbb2)
 ## 🛠️ Tecnologias e Protocolos
 
 | Camada               | Tecnologia                                                   | Protocolo         |
