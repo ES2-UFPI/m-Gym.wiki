@@ -12,3 +12,5 @@ A seguir estão listadas as principais tecnologias adotadas no desenvolvimento d
 | **ORM**                | **SQLAlchemy**                                                          | Permite manipulação de dados em Python com consistência e integração com FastAPI.         |
 | **Hospedagem Frontend**| **Vercel**                                                              | Deploy contínuo e integrado com GitHub. Otimizado para projetos Next.js.                   |
 | **Hospedagem Backend** | **Railway**                                                             | Suporte nativo a projetos Python com bancos SQL. Facilita deploy, CI/CD e variáveis de ambiente. |
+
+O editor de código-fonte a ser utilizado será o **Visual Studio Code**.
