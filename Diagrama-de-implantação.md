@@ -66,7 +66,7 @@ Esses serviços são acessados de forma segura pela API, que atua como intermedi
 
 | Camada               | Tecnologia                                                   | Protocolo         |
 |----------------------|--------------------------------------------------------------|-------------------|
-| **Frontend**         | Next.js 15 + React + TypeScript + TailwindCSS + shadcn/ui    | HTTPS (REST)      |
+| **Frontend**         | Next.js + React + TypeScript + TailwindCSS + shadcn/ui    | HTTPS (REST)      |
 | **API REST**         | FastAPI + SQLAlchemy (Python)                                | HTTPS (REST), TCP |
 | **Banco de Dados**   | MySQL                                                        | TCP/IP            |
 | **Serviços Externos**| Firebase (FCM), OAuth2, SMTP (opcional)                      | HTTPS/JSON        |
