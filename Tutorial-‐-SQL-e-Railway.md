@@ -43,3 +43,77 @@ Durante a instalação, defina uma senha para o usuário root
 
 Cole este script no SQL Editor:
 
+``` 
+CREATE DATABASE IF NOT EXISTS teste;
+USE teste;
+
+CREATE TABLE usuarios (
+    user_id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL
+);
+
+CREATE TABLE atividades (
+    atv_id INT AUTO_INCREMENT PRIMARY KEY,
+    descricao VARCHAR(200) NOT NULL,
+    usuario_id INT,
+    FOREIGN KEY (usuario_id) REFERENCES usuarios(user_id)
+);
+
+INSERT INTO usuarios (nome, email) VALUES
+('Ana Clara', 'ana.clara@email.com'),
+('Bruno Costa', 'bruno.costa@email.com'),
+('Camila Rocha', 'camila.rocha@email.com'),
+('Diego Martins', 'diego.martins@email.com'),
+('Eduarda Lima', 'eduarda.lima@email.com');
+
+INSERT INTO atividades (descricao, usuario_id) VALUES
+('Treino funcional', 1),
+('Spinning', 2),
+('Pilates', 3),
+('Musculação', 1),
+('Crossfit', 4),
+('Yoga', 5),
+('Cardio leve', 2),
+('Zumba', 3);
+```
+ Consultas de Exemplo
+
+```
+SELECT u.nome, u.email, a.descricao
+FROM usuarios u
+JOIN atividades a ON u.user_id = a.usuario_id;
+
+SELECT u.nome, COUNT(a.atv_id) AS total_atividades
+FROM usuarios u
+LEFT JOIN atividades a ON u.user_id = a.usuario_id
+GROUP BY u.user_id, u.nome;
+```
+
+#Como Usar o Banco de Dados no Railway
+## Criando um Banco no Railway
+
+1. Vá para https://railway.app/
+
+2. Faça login
+
+3. Clique em "New Project" > "Provision MySQL"
+
+4. O banco será criado automaticamente
+
+## Pegando as Credenciais
+
+1. Dentro do projeto, clique no banco de dados
+
+2. Vá em "Connect"
+
+3. Pegue os dados de conexão, exemplo:
+
+```
+mysql -h turntable.proxy.rlwy.net \
+      -u root \
+      -p <SENHA> \
+      --port 23137 \
+      --protocol=TCP railway
+```
+
