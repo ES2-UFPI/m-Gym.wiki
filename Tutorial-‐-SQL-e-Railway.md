@@ -117,3 +117,33 @@ mysql -h turntable.proxy.rlwy.net \
       --protocol=TCP railway
 ```
 
+## Interpretando os dados:
+
+| Variável | Valor|
+|-----|-----|
+| Host | turntable.proxy.rlwy.net|
+| Port | 23137 |
+| User | root |
+| Password |(a senha gerada) |
+| Database | Railway |
+
+## Conectando pelo MySQL Workbench
+1. Abra o Workbench
+
+2. Clique em + e configure:
+
+* >  Connection Name: Railway DB
+
+* > Host: turntable.proxy.rlwy.net
+
+* > Port: 23137
+
+* > Username: root
+
+* > Password: Cole a senha (store in vault)
+
+3. Clique em Test Connection
+
+4. Conecte e selecione o banco railway
+
+5. Execute os scripts SQL normalmente
