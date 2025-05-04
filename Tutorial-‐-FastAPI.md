@@ -67,6 +67,24 @@ def delete_profile():
     return {"message": "Profile deleted"}
 ```
 
+---
+
+## 🔄 Métodos HTTP e Ações REST
+
+No padrão REST, as ações de uma API são baseadas em métodos HTTP. Abaixo estão as rotas usadas na aplicação e suas respectivas ações REST:
+
+| Método HTTP | Caminho da Rota     | Ação REST       | Descrição                                      |
+|-------------|---------------------|------------------|------------------------------------------------|
+| `GET`       | `/`                 | Read (Ler)       | Retorna uma mensagem inicial                  |
+| `GET`       | `/quadrado/{n}`     | Read (Ler)       | Calcula e retorna o quadrado de um número     |
+| `POST`      | `/profile`          | Create (Criar)   | Cria um novo perfil fictício                  |
+| `PUT`       | `/profile`          | Update (Atualizar)| Atualiza os dados de um perfil               |
+| `DELETE`    | `/profile`          | Delete (Excluir) | Remove um perfil                              |
+
+Essa tabela resume como a aplicação implementa as operações CRUD (Create, Read, Update, Delete) seguindo o estilo REST.
+
+---
+
 ## ▶️ Passo 4: Executar o Servidor
 No terminal, execute:
 ```bash
