@@ -7,7 +7,10 @@
 
    Verifique a instalação:
    
-   ![image](https://github.com/user-attachments/assets/ffb6f803-f667-4827-98f5-74c7ef5d2759)
+   ```
+   node -v
+   npm -v
+   ```
 
 
 ### 🖥️ Criação do projeto React + TS
@@ -19,7 +22,13 @@
 
    📌 Inicialização
  
-   ![image](https://github.com/user-attachments/assets/6b4bb6ce-2e8f-4e3f-8480-b34381e79518)
+   ```
+   mkdir backend
+   cd backend
+   npm init -y
+   npm install typescript ts-node-dev @types/node express cors
+   npx tsc --init
+   ```
 
    📁 Estrutura
 
