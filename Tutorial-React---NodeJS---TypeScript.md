@@ -27,21 +27,6 @@
 
    ✏️ src/index.ts
    
-   `import express from 'express';
-import cors from 'cors';
-
-const app = express();
-app.use(cors());
-app.use(express.json());
-
-app.get('/', (req, res) => {
-  res.send('Olá do Backend!');
-});
-
-app.listen(3001, () => {
-  console.log('Servidor rodando na porta 3001');
-});
-`
    import express from 'express';
    import cors from 'cors';
 
@@ -103,7 +88,7 @@ app.listen(3001, () => {
 
    Backend: adicionar rota POST simulando persistência em memória
    
-   `oi`
+   ```
    const mensagens: string[] = [];
 
    app.post('/mensagem', (req, res) => {
@@ -115,6 +100,7 @@ app.listen(3001, () => {
    app.get('/mensagem', (req, res) => {
      res.json(mensagens);
    });
+   ```
 
    Frontend: formulário para enviar mensagens
 
