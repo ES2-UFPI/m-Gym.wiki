@@ -61,8 +61,8 @@
    npm start
 
    ✏️ Exemplo de App.tsx (consumindo backend)
-
-   <h1>
+   
+   ``
    import { useEffect, useState } from 'react';
 
    function App() {
@@ -82,7 +82,7 @@
    }
 
    export default App;
-   </h1>
+   ``
 
 ### 💾 Exemplo de Persistência (local e servidor)
 
