@@ -82,7 +82,7 @@
    }
 
    export default App;
-   <\h1>
+   </h1>
 
 ### 💾 Exemplo de Persistência (local e servidor)
 
