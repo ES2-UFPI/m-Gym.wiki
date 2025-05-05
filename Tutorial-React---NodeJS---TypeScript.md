@@ -62,7 +62,7 @@
 
    ✏️ Exemplo de App.tsx (consumindo backend)
    
-   ``
+
    import { useEffect, useState } from 'react';
 
    function App() {
@@ -82,12 +82,13 @@
    }
 
    export default App;
-   ``
+
 
 ### 💾 Exemplo de Persistência (local e servidor)
 
    Backend: adicionar rota POST simulando persistência em memória
-
+   
+   "
    const mensagens: string[] = [];
 
    app.post('/mensagem', (req, res) => {
@@ -99,7 +100,7 @@
    app.get('/mensagem', (req, res) => {
      res.json(mensagens);
    });
-
+   "
 
    Frontend: formulário para enviar mensagens
 
