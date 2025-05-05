@@ -12,7 +12,8 @@
 
 ### 🖥️ Criação do projeto React + TS
    📁 Crie uma pasta com essa estrutura
-   ![image](https://github.com/user-attachments/assets/83a71d57-4c8c-4978-bbd8-f94313158571)
+   ![image](https://github.com/user-attachments/assets/bb047a35-8c03-4287-ae06-d3397a316216)
+
 
 ### Criação do backend Node + TS
 
