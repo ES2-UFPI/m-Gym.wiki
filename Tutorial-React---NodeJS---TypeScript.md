@@ -27,6 +27,7 @@
 
    ✏️ src/index.ts
    
+   ```
    import express from 'express';
    import cors from 'cors';
 
@@ -41,28 +42,33 @@
    app.listen(3001, () => {
      console.log('Servidor rodando na porta 3001');
    });
+   ```
 
    🔧 package.json (scripts)
 
+   ```
    "scripts": {
      "dev": "ts-node-dev src/index.ts"
    }
+   ```
 
    ▶️ Rodar servidor
 
-   npm run dev
+   ```npm run dev```
 
 ### 💻 Frontend com React + TypeScript
 
    📌 Criar projeto
 
+   ```
    npx create-react-app frontend --template typescript
    cd frontend
    npm start
+   ```
 
    ✏️ Exemplo de App.tsx (consumindo backend)
    
-
+   ```
    import { useEffect, useState } from 'react';
 
    function App() {
@@ -82,6 +88,7 @@
    }
 
    export default App;
+   ```
 
 
 ### 💾 Exemplo de Persistência (local e servidor)
@@ -104,6 +111,7 @@
 
    Frontend: formulário para enviar mensagens
 
+   ```
    const [input, setInput] = useState('');
    const [mensagens, setMensagens] = useState<string[]>([]);
 
@@ -121,3 +129,4 @@
      const dados = await res.json();
      setMensagens(dados);
    };
+   ```
