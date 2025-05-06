@@ -102,6 +102,6 @@
    export default App;
    ```
 
-### Link
+### 🚀 Link Tutorial
 
-   https://drive.google.com/file/d/1u_Aury3GPdl4gpoA6TuPS5zsCFfrRyq9/view?usp=drive_link
+   https://drive.google.com/drive/folders/1ZxS6G2sIYJAXhkD577nNLPOUs1XWOlEK?usp=sharing
