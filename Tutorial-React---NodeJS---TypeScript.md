@@ -81,12 +81,13 @@
    import { useEffect, useState } from 'react';
 
    function App() {
-     const [mensagem, setMensagem] = useState('');
+     const [mensagem, setMensagem] = useState('Carregando...');
 
      useEffect(() => {
-          fetch('http://localhost:3001')
-         .then(res => res.text())
-         .then(data => setMensagem(data));
+       // Simula um delay como se fosse de uma API
+       setTimeout(() => {
+         setMensagem('Olá, mundo vindo de uma "API"!');
+       }, 1000);
      }, []);
 
      return (
@@ -95,6 +96,8 @@
        </div>
      );
    }
+        );
+      }
 
    export default App;
    ```
