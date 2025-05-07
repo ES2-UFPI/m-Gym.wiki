@@ -1,4 +1,7 @@
 # Como Usar MySQL Localmente com Workbench
+Vídeo para tutorial Local: [MySQL localmente](https://drive.google.com/file/d/1v3Ra9EyV7gPzrB1-phpSo2WnkqoaiU8b/view?usp=sharing)
+Vídeo para tutorial remoto: [MySQL remotamente](https://drive.google.com/file/d/1-JA09ssagLS1wQGPdye8wJ5G4QOgEFvh/view?usp=sharing)
+
 ##  Requisitos
 * [MySQL Server](https://dev.mysql.com/downloads/installer/)
 
