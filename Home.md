@@ -23,5 +23,5 @@ Desenvolvido como parte das atividades da disciplina **Engenharia de Software 2 
 ## Documentos e informações do projeto
 
 - Especificação de Requisitos de Software: [ERSW - m-Gym 1.0](https://docs.google.com/document/d/16krlg11nvGx558T7Ka0UFo6GCrP7J_-tR-mPeuOJzVA/edit?usp=sharing)
-
+- Backlog de Atividades: [Planilha Backlog](https://docs.google.com/spreadsheets/d/1a4-yZ5X0nJMb3N-Xwiaq82KVQkn49XdQi2RNygxjtGQ/edit?usp=sharing)
 ---
