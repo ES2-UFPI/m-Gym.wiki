@@ -1,6 +1,7 @@
 # 🚀 Tutorial: Criando uma Aplicação Simples com FastAPI
 
 Este tutorial irá guiá-lo na criação de uma API simples usando **FastAPI**, desde a preparação do ambiente até a implementação de múltiplas rotas (GET, POST, PUT e DELETE).
+Link para tutorial: [Tutorial FastAPI](https://drive.google.com/file/d/1syF2Mij5gUleDklYbMqcbJNWboJBeH6S/view?usp=drive_link)
 
 ---
 
