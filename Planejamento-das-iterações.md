@@ -13,7 +13,7 @@
 |------------------|---------------------|
 | Data de início   | 13/05/2025          |
 | Data de término  | 27/05/2025          |
-| Total de pontos  | 90                  |
+| Total de pontos  | 76                  |
 | Duração          | 14 dias             |
 | Líder            | [Yasmine Silva](https://github.com/yasmineecosta)  |
 
@@ -36,7 +36,7 @@ A equipe definiu que, nesta sprint, seriam desenvolvidas as seguintes funcionali
 - Criação de perfil de usuários (RF2)
 - Edição de perfil (RF3)
 
-Durante o planejamento, cada funcionalidade foi decomposta em atividades técnicas menores e estimadas em pontos utilizando a técnica **Planning Poker**. O backlog da sprint totalizou **41 pontos**.
+Durante o planejamento, cada funcionalidade foi decomposta em atividades técnicas menores e estimadas em pontos utilizando a técnica **Planning Poker**. O backlog da sprint totalizou **76 pontos**.
 
 A equipe optou por priorizar essas funcionalidades com base na lógica de dependência do sistema (autenticação e identificação de usuários são pré-requisitos para todas as demais funcionalidades). Ao final da sprint, espera-se que o sistema permita que um novo usuário se registre, personalize seu perfil e consiga se autenticar para uso contínuo da plataforma.
 
