@@ -72,3 +72,31 @@ As tarefas foram registradas como **issues no GitHub** e associadas ao **quadro 
 | RF3 - Edição de perfil          | atualizar dados do perfil no banco                              | [#19](https://github.com/ES2-UFPI/m-Gym/issues/19)    | 4      | --- (Banco de Dados)            | ☐          |
 | RF3 - Edição de perfil          | confirmação visual de perfil atualizado                         | [#20](https://github.com/ES2-UFPI/m-Gym/issues/20)    | 1      | --- (Frontend)                     | ☐          |
 | RF3 - Edição de perfil          | edição de perfil com validações                                 | [#21](https://github.com/ES2-UFPI/m-Gym/issues/21)    | 2      | --- (QA)                         | ☐          |
+
+## 📊 Avaliação do Desempenho
+
+| Membro        | Desempenho                        | Avaliação |
+|---------------|-----------------------------------|-----------|
+| ...           | ...                               | ...       |
+| ...           | ...                               | ...       |
+| ...           | ...                               | ...       |
+
+---
+
+## 🔍 Sprint Review
+
+### Planejado
+- ...
+
+### Implementado
+- ...
+
+---
+
+## 🔄 Sprint Retrospective
+
+### Problemas
+- ...
+
+### Ações
+- ...
