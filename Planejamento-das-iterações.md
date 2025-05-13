@@ -40,7 +40,7 @@ Durante o planejamento, cada funcionalidade foi decomposta em atividades técnic
 
 A equipe optou por priorizar essas funcionalidades com base na lógica de dependência do sistema (autenticação e identificação de usuários são pré-requisitos para todas as demais funcionalidades). Ao final da sprint, espera-se que o sistema permita que um novo usuário se registre, personalize seu perfil e consiga se autenticar para uso contínuo da plataforma.
 
-As tarefas foram registradas como **issues no GitHub** e associadas ao **quadro do projeto**. Cada item também está vinculado ao seu respectivo requisito funcional e caso de uso, conforme especificado na [documentação de requisitos do m-Gym](#).
+As tarefas foram registradas como **issues no GitHub** e associadas ao **quadro do projeto**. Cada item também está vinculado ao seu respectivo requisito funcional e caso de uso, conforme especificado na [documentação de requisitos do m-Gym](https://docs.google.com/document/d/16krlg11nvGx558T7Ka0UFo6GCrP7J_-tR-mPeuOJzVA/edit?usp=sharing).
 
 ---
 
