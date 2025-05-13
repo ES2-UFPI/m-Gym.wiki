@@ -25,7 +25,7 @@
 | Desenvolvedor e Revisor | [Pedro Soares](https://github.com/pedroFeitosaSoares)               |
 | Desenvolvedor e Revisor | [Felipe Lages](https://github.com/Felps-LDL)              |
 
-## 📚 História da Sprint
+## 📚 História Planejada do Sprint
 
 Esta sprint tem como objetivo desenvolver as funcionalidades **essenciais** que possibilitam a entrada, identificação e personalização de usuários no sistema m-Gym. Essas funcionalidades são consideradas prioritárias por fornecerem a base para todas as interações futuras dentro da plataforma, como criação de desafios, rankings e histórico de atividades.
 
@@ -41,15 +41,7 @@ Durante o planejamento, cada funcionalidade foi decomposta em atividades técnic
 A equipe optou por priorizar essas funcionalidades com base na lógica de dependência do sistema (autenticação e identificação de usuários são pré-requisitos para todas as demais funcionalidades). Ao final da sprint, espera-se que o sistema permita que um novo usuário se registre, personalize seu perfil e consiga se autenticar para uso contínuo da plataforma.
 
 As tarefas foram registradas como **issues no GitHub** e associadas ao **quadro do projeto**. Cada item também está vinculado ao seu respectivo requisito funcional e caso de uso, conforme especificado na [documentação de requisitos do m-Gym](https://docs.google.com/document/d/16krlg11nvGx558T7Ka0UFo6GCrP7J_-tR-mPeuOJzVA/edit?usp=sharing).
+## História Planejada do Sprint
 
----
-
-## 🧩 Funcionalidades da Sprint 1
-
-| ID  | Requisito                     | Caso de Uso Relacionado | Pontos |
-|-----|-------------------------------|--------------------------|--------|
-| RF1 | Cadastro de usuários          | UC1 – Cadastrar usuário  | 11     |
-| —   | Login de usuário              | —                        | 10     |
-| RF2 | Criação de perfil de usuários | UC1 – Cadastrar usuário  | 9      |
-| RF3 | Edição de perfil              | UC2 – Editar perfil      | 11     |
-|     | **Total estimado**            |                          | **41** |
+| Backlog Item                  | Atividade                                      | Issues | Pontos | Responsável                         | Finalizada |
+|------------------------------|------------------------------------------------|--------|--------|-------------------------------------|------------|
