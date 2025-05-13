@@ -13,7 +13,7 @@
 |------------------|---------------------|
 | Data de início   | 13/05/2025          |
 | Data de término  | 27/05/2025          |
-| Total de pontos  | 40                  |
+| Total de pontos  | 90                  |
 | Duração          | 14 dias             |
 | Líder            | [Yasmine Silva](https://github.com/yasmineecosta)  |
 
