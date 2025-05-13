@@ -42,32 +42,33 @@ A equipe optou por priorizar essas funcionalidades com base na lógica de depend
 
 As tarefas foram registradas como **issues no GitHub** e associadas ao **quadro do projeto**. Cada item também está vinculado ao seu respectivo requisito funcional e caso de uso, conforme especificado na [documentação de requisitos do m-Gym](https://docs.google.com/document/d/16krlg11nvGx558T7Ka0UFo6GCrP7J_-tR-mPeuOJzVA/edit?usp=sharing).
 
+
 ## História Planejada do Sprint
 | Backlog Item               | Atividade                                                     | Issue | Pontos | Responsável                           | Finalizada |
 |----------------------------|---------------------------------------------------------------|--------|--------|---------------------------------------|------------|
-| RF1 - Cadastro de usuários | criar interface de cadastro de usuário                        | #1     | 2      | [Felipe Lages](https://github.com/Felps-LDL)(Front-end)                     | ☐          |
-| RF1 - Cadastro de usuários | validação dos campos do formulário                            | #2     | 2      | [Felipe Lages](https://github.com/Felps-LDL)(Front-end)                     | ☐          |
-| RF1 - Cadastro de usuários | model de usuário com validações                               | #4     | 4      | [Yasmine Silva](https://github.com/yasmineecosta) (Backend)                     | ☐          |
-| RF1 - Cadastro de usuários | endpoint de cadastro de usuário                               | #5     | 2      | [Yasmine Silva](https://github.com/yasmineecosta) (Backend)                     | ☐          |
-| RF1 - Cadastro de usuários | integração da tela de cadastro com a API                      | #7     | 4      | [Felipe Lages](https://github.com/Felps-LDL) (Frontend), [Pedro Soares](https://github.com/pedroFeitosaSoares) (Backend) | ☐          |
-| RF1 - Cadastro de usuários | verificação de unicidade de e-mail no cadastro                | #10    | 5      | [Pedro Soares](https://github.com/pedroFeitosaSoares) (Banco de Dados)            | ☐          |
-| RF1 - Cadastro de usuários | teste de cadastro de novo usuário                             | #13    | 2      | [Yasmine Silva](https://github.com/yasmineecosta), [Felipe Lages](https://github.com/Felps-LDL) (QA)                         | ☐          |
-| Login de usuário           | criar interface de login                                      | #6     | 1      | --- (Frontend)                     | ☐          |
-| Login de usuário           | feat: endpoint de autenticação do usuário                     | #3     | 5      | --- (Backend)                     | ☐          |
-| Login de usuário           | tratamento de erros no login                                  | #8     | 3      | --- (Frontend)                     | ☐          |
-| Login de usuário           | redirecionamento pós-login                                    | #9     | 3      | --- (Frontend)                     | ☐          |
-| Login de usuário           | middleware de autenticação JWT                                | #11    | 5      | --- (Backend)                     | ☐          |
-| Login de usuário           | testar login e acesso autenticado                             | #12    | 2      | --- (QA)                         | ☐          |
-| Criação de perfil         | Tela inicial de criação de perfil                              | #17    | 1      | --- (Frontend)                     | ☐          |
-| Criação de perfil         | Model e relacionamento do perfil com usuário                   | #22    | 2      | --- (Backend)                     | ☐          |
-| Criação de perfil         | endpoint de criação de perfil                                  | #23    | 5      | --- (Backend)                     | ☐          |
-| Criação de perfil         | Validação do formulário de perfil                              | #24    | 3      | --- (Frontend)                     | ☐          |
-| Criação de perfil         | Integração da criação de perfil com backend                    | #25    | 4      | --- (Frontend), --- (Backend)       | ☐          |
-| Criação de perfil         | Criação de perfis distintos com sucesso                        | #26    | 3      | --- (QA)                         | ☐          |
-| Edição de perfil          | interface de edição de perfil com dados carregados              | #14    | 4      | --- (Frontend)                     | ☐          |
-| Edição de perfil          | campos adicionais na edição de perfil                           | #15    | 2      | --- (Frontend)                     | ☐          |
-| Edição de perfil          | endpoint de atualização de perfil                               | #16    | 2      | --- (Backend)                     | ☐          |
-| Edição de perfil          | feedback de edição de perfil (sucesso/erro)                     | #18    | 3      | --- (Frontend)                     | ☐          |
-| Edição de perfil          | atualizar dados do perfil no banco                              | #19    | 4      | --- (Banco de Dados)            | ☐          |
-| Edição de perfil          | confirmação visual de perfil atualizado                         | #20    | 1      | --- (Frontend)                     | ☐          |
-| Edição de perfil          | edição de perfil com validações                                 | #21    | 2      | --- (QA)                         | ☐          |
+| RF1 - Cadastro de usuários | criar interface de cadastro de usuário                        | [#1](https://github.com/ES2-UFPI/m-Gym/issues/1)     | 2      | [Felipe Lages](https://github.com/Felps-LDL)(Front-end)                     | ☐          |
+| RF1 - Cadastro de usuários | validação dos campos do formulário                            | [#2](https://github.com/ES2-UFPI/m-Gym/issues/2)     | 2      | [Felipe Lages](https://github.com/Felps-LDL)(Front-end)                     | ☐          |
+| RF1 - Cadastro de usuários | model de usuário com validações                               | [#4](https://github.com/ES2-UFPI/m-Gym/issues/4)     | 4      | [Yasmine Silva](https://github.com/yasmineecosta) (Backend)                     | ☐          |
+| RF1 - Cadastro de usuários | endpoint de cadastro de usuário                               | [#5](https://github.com/ES2-UFPI/m-Gym/issues/5)     | 2      | [Yasmine Silva](https://github.com/yasmineecosta) (Backend)                     | ☐          |
+| RF1 - Cadastro de usuários | integração da tela de cadastro com a API                      | [#7](https://github.com/ES2-UFPI/m-Gym/issues/7)     | 4      | [Felipe Lages](https://github.com/Felps-LDL) (Frontend), [Pedro Soares](https://github.com/pedroFeitosaSoares) (Backend) | ☐          |
+| RF1 - Cadastro de usuários | verificação de unicidade de e-mail no cadastro                | [#10](https://github.com/ES2-UFPI/m-Gym/issues/10)    | 5      | [Pedro Soares](https://github.com/pedroFeitosaSoares) (Banco de Dados)            | ☐          |
+| RF1 - Cadastro de usuários | teste de cadastro de novo usuário                             | [#13](https://github.com/ES2-UFPI/m-Gym/issues/13)    | 2      | [Yasmine Silva](https://github.com/yasmineecosta), [Felipe Lages](https://github.com/Felps-LDL) (QA)                         | ☐          |
+| Login de usuário           | criar interface de login                                      | [#6](https://github.com/ES2-UFPI/m-Gym/issues/6)     | 1      | --- (Frontend)                     | ☐          |
+| Login de usuário           | feat: endpoint de autenticação do usuário                     | [#3](https://github.com/ES2-UFPI/m-Gym/issues/3)     | 5      | --- (Backend)                     | ☐          |
+| Login de usuário           | tratamento de erros no login                                  | [#8](https://github.com/ES2-UFPI/m-Gym/issues/8)     | 3      | --- (Frontend)                     | ☐          |
+| Login de usuário           | redirecionamento pós-login                                    | [#9](https://github.com/ES2-UFPI/m-Gym/issues/9)     | 3      | --- (Frontend)                     | ☐          |
+| Login de usuário           | middleware de autenticação JWT                                | [#11](https://github.com/ES2-UFPI/m-Gym/issues/11)    | 5      | --- (Backend)                     | ☐          |
+| Login de usuário           | testar login e acesso autenticado                             | [#12](https://github.com/ES2-UFPI/m-Gym/issues/12)    | 2      | --- (QA)                         | ☐          |
+| Criação de perfil         | Tela inicial de criação de perfil                              | [#17](https://github.com/ES2-UFPI/m-Gym/issues/17)    | 1      | --- (Frontend)                     | ☐          |
+| Criação de perfil         | Model e relacionamento do perfil com usuário                   | [#22](https://github.com/ES2-UFPI/m-Gym/issues/22)    | 2      | --- (Backend)                     | ☐          |
+| Criação de perfil         | endpoint de criação de perfil                                  | [#23](https://github.com/ES2-UFPI/m-Gym/issues/23)    | 5      | --- (Backend)                     | ☐          |
+| Criação de perfil         | Validação do formulário de perfil                              | [#24](https://github.com/ES2-UFPI/m-Gym/issues/24)    | 3      | --- (Frontend)                     | ☐          |
+| Criação de perfil         | Integração da criação de perfil com backend                    | [#25](https://github.com/ES2-UFPI/m-Gym/issues/25)    | 4      | --- (Frontend), --- (Backend)       | ☐          |
+| Criação de perfil         | Criação de perfis distintos com sucesso                        | [#26](https://github.com/ES2-UFPI/m-Gym/issues/26)    | 3      | --- (QA)                         | ☐          |
+| Edição de perfil          | interface de edição de perfil com dados carregados              | [#14](https://github.com/ES2-UFPI/m-Gym/issues/14)    | 4      | --- (Frontend)                     | ☐          |
+| Edição de perfil          | campos adicionais na edição de perfil                           | [#15](https://github.com/ES2-UFPI/m-Gym/issues/15)    | 2      | --- (Frontend)                     | ☐          |
+| Edição de perfil          | endpoint de atualização de perfil                               | [#16](https://github.com/ES2-UFPI/m-Gym/issues/16)    | 2      | --- (Backend)                     | ☐          |
+| Edição de perfil          | feedback de edição de perfil (sucesso/erro)                     | [#18](https://github.com/ES2-UFPI/m-Gym/issues/18)    | 3      | --- (Frontend)                     | ☐          |
+| Edição de perfil          | atualizar dados do perfil no banco                              | [#19](https://github.com/ES2-UFPI/m-Gym/issues/19)    | 4      | --- (Banco de Dados)            | ☐          |
+| Edição de perfil          | confirmação visual de perfil atualizado                         | [#20](https://github.com/ES2-UFPI/m-Gym/issues/20)    | 1      | --- (Frontend)                     | ☐          |
+| Edição de perfil          | edição de perfil com validações                                 | [#21](https://github.com/ES2-UFPI/m-Gym/issues/21)    | 2      | --- (QA)                         | ☐          |
