@@ -25,7 +25,7 @@
 | Desenvolvedor e Revisor | [Pedro Soares](https://github.com/pedroFeitosaSoares)               |
 | Desenvolvedor e Revisor | [Felipe Lages](https://github.com/Felps-LDL)              |
 
-## 📚 História Planejada do Sprint
+## História Planejada do Sprint
 
 Esta sprint tem como objetivo desenvolver as funcionalidades **essenciais** que possibilitam a entrada, identificação e personalização de usuários no sistema m-Gym. Essas funcionalidades são consideradas prioritárias por fornecerem a base para todas as interações futuras dentro da plataforma, como criação de desafios, rankings e histórico de atividades.
 
@@ -42,8 +42,6 @@ A equipe optou por priorizar essas funcionalidades com base na lógica de depend
 
 As tarefas foram registradas como **issues no GitHub** e associadas ao **quadro do projeto**. Cada item também está vinculado ao seu respectivo requisito funcional e caso de uso, conforme especificado na [documentação de requisitos do m-Gym](https://docs.google.com/document/d/16krlg11nvGx558T7Ka0UFo6GCrP7J_-tR-mPeuOJzVA/edit?usp=sharing).
 
-
-## História Planejada do Sprint
 | Backlog Item               | Atividade                                                     | Issue | Pontos | Responsável                           | Finalizada |
 |----------------------------|---------------------------------------------------------------|--------|--------|---------------------------------------|------------|
 | RF1 - Cadastro de usuários | criar interface de cadastro de usuário                        | [#1](https://github.com/ES2-UFPI/m-Gym/issues/1)     | 2      | [Felipe Lages](https://github.com/Felps-LDL)(Front-end)                     | ☐          |
@@ -73,7 +71,7 @@ As tarefas foram registradas como **issues no GitHub** e associadas ao **quadro 
 | RF3 - Edição de perfil          | confirmação visual de perfil atualizado                         | [#20](https://github.com/ES2-UFPI/m-Gym/issues/20)    | 1      | --- (Frontend)                     | ☐          |
 | RF3 - Edição de perfil          | edição de perfil com validações                                 | [#21](https://github.com/ES2-UFPI/m-Gym/issues/21)    | 2      | --- (QA)                         | ☐          |
 
-## 📊 Avaliação do Desempenho
+## Avaliação do Desempenho
 
 | Membro        | Desempenho                        | Avaliação |
 |---------------|-----------------------------------|-----------|
@@ -83,7 +81,7 @@ As tarefas foram registradas como **issues no GitHub** e associadas ao **quadro 
 
 ---
 
-## 🔍 Sprint Review
+## Sprint Review
 
 ### Planejado
 - ...
@@ -93,7 +91,7 @@ As tarefas foram registradas como **issues no GitHub** e associadas ao **quadro 
 
 ---
 
-## 🔄 Sprint Retrospective
+## Sprint Retrospective
 
 ### Problemas
 - ...
