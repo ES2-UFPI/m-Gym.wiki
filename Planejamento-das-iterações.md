@@ -68,7 +68,7 @@ As tarefas foram registradas como **issues no GitHub** e associadas ao **quadro 
 | RF3 - Edição de perfil          | endpoint de atualização de perfil                               | [#16](https://github.com/ES2-UFPI/m-Gym/issues/16)    | 2      | --- (Backend)                     | ✅          |
 | RF3 - Edição de perfil          | feedback de edição de perfil (sucesso/erro)                     | [#18](https://github.com/ES2-UFPI/m-Gym/issues/18)    | 3      | --- (Frontend)                     | ☐          |
 | RF3 - Edição de perfil          | atualizar dados do perfil no banco                              | [#19](https://github.com/ES2-UFPI/m-Gym/issues/19)    | 4      | [Pedro Soares](https://github.com/pedroFeitosaSoares), [Yasmine Silva](https://github.com/yasmineecosta) (Banco de Dados)            | ☐          |
-| RF3 - Edição de perfil          | confirmação visual de perfil atualizado                         | [#20](https://github.com/ES2-UFPI/m-Gym/issues/20)    | 1      | [Pedro Soares](https://github.com/pedroFeitosaSoares) (Frontend), [Felipe Lages](https://github.com/Felps-LDL) (Frontend)                     | ☐          |
+| RF3 - Edição de perfil          | confirmação visual de perfil atualizado                         | [#20](https://github.com/ES2-UFPI/m-Gym/issues/20)    | 1      | [Pedro Soares](https://github.com/pedroFeitosaSoares) (Frontend), [Felipe Lages](https://github.com/Felps-LDL) (Frontend)                     | ✅          |
 | RF3 - Edição de perfil          | edição de perfil com validações                                 | [#21](https://github.com/ES2-UFPI/m-Gym/issues/21)    | 2      | --- (QA)                         | ☐          |
 
 ## Avaliação do Desempenho
