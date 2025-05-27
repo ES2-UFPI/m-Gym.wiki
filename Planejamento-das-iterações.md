@@ -71,30 +71,47 @@ As tarefas foram registradas como **issues no GitHub** e associadas ao **quadro 
 | RF3 - Edição de perfil          | confirmação visual de perfil atualizado                         | [#20](https://github.com/ES2-UFPI/m-Gym/issues/20)    | 1      | [Pedro Soares](https://github.com/pedroFeitosaSoares) (Frontend), [Felipe Lages](https://github.com/Felps-LDL) (Frontend)                     | ✅          |
 | RF3 - Edição de perfil          | edição de perfil com validações                                 | [#21](https://github.com/ES2-UFPI/m-Gym/issues/21)    | 2      | [Pedro Soares](https://github.com/pedroFeitosaSoares), [Felipe Lages](https://github.com/Felps-LDL), [Yasmine Silva](https://github.com/yasmineecosta) (QA)                         | ✅          |
 
-## Avaliação do Desempenho
+## 📊 Avaliação do Desempenho
 
-| Membro        | Desempenho                        | Avaliação |
-|---------------|-----------------------------------|-----------|
-| ...           | ...                               | ...       |
-| ...           | ...                               | ...       |
-| ...           | ...                               | ...       |
-
----
-
-## Sprint Review
-
-### Planejado
-- ...
-
-### Implementado
-- ...
+| Membro           | Desempenho                                                           | Avaliação |
+|------------------|----------------------------------------------------------------------|-----------|
+| Yasmine Silva    | Concluiu todas as tarefas atribuídas no backend com êxito            | 1.0       |
+| Pedro Soares     | Contribuiu para a implementação de frontend e testes das rotas iniciais e avançadas além de contribuir na resolução de bugs         | 1.0       |
+| Felipe Lages     | Trabalhou no modelo de autenticação e validação do usuário           | 1.0       |
 
 ---
 
-## Sprint Retrospective
+## 🧾 Sprint Review
 
-### Problemas
-- ...
+### ✅ Planejado
 
-### Ações
-- ...
+- Implementar sistema de autenticação (cadastro e login) no backend com FastAPI
+- Criar e editar perfis de usuário
+- Estabelecer base da estrutura backend com FastAPI
+- Criar estrutura inicial da API REST com FastAPI
+- Iniciar testes básicos das rotas implementadas
+
+### 🚀 Implementado
+
+- Sistema completo de autenticação (cadastro e login) no backend com FastAPI
+- Criação e edição de perfis de usuário funcional
+- Backend executando com sucesso via FastAPI
+- Integração básica com frontend iniciada
+- Testes manuais realizados nas rotas de autenticação e perfil
+
+---
+
+## 🔄 Sprint Retrospective
+
+### 🛠 Problemas
+
+- Falta de Implementações mais profundas
+- Tempo limitado para testes automatizados
+- Documentação técnica inicial ainda precisa de mais detalhes
+
+### ✅ Ações para Melhoria
+
+- Iniciar implementações de novas funcionalidades no início da proxima sprint
+- Melhorar a documentação de uso e desenvolvimento da API com FastAPI
+- Realizar reuniões de alinhamento semanais para acompanhamento de progresso
+- Adotar um padrão de commits e organização de PRs
