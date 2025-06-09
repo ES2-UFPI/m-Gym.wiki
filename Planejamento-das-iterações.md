@@ -115,3 +115,91 @@ As tarefas foram registradas como **issues no GitHub** e associadas ao **quadro 
 - Melhorar a documentação de uso e desenvolvimento da API com FastAPI
 - Realizar reuniões de alinhamento semanais para acompanhamento de progresso
 - Adotar um padrão de commits e organização de PRs
+
+
+# Sprint 2
+
+## Informações do Sprint
+
+| Descrição        | Valor               |
+|------------------|---------------------|
+| Data de início   | 12/06/2025          |
+| Data de término  | 26/06/2025          |
+| Total de pontos  | 61                  |
+| Duração          | 14 dias             |
+| Líder            | [Pedro Soares](https://github.com/PedroFeitosaSoares)  |
+
+## Papéis
+
+| Papel                 | Nome                        |
+|-----------------------|-----------------------------|
+| Desenvolvedor e Revisor | [Yasmine Silva](https://github.com/yasmineecosta) |
+| Desenvolvedor e Revisor | [Pedro Soares](https://github.com/pedroFeitosaSoares) |
+| Desenvolvedor e Revisor | [Felipe Lages](https://github.com/Felps-LDL) |
+
+## História Planejada do Sprint
+
+Esta sprint tem como objetivo implementar as funcionalidades relacionadas à criação e participação em desafios, bem como o registro e visualização de atividades físicas realizadas pelos usuários. Essas funcionalidades são fundamentais para a proposta gamificada e social da plataforma.
+
+Serão desenvolvidos os seguintes requisitos funcionais:
+
+- RF4: Criação de Desafios Fitness
+- RF5: Participação em Desafios
+- RF6: Registro de Atividades
+- RF7: Histórico de Atividades
+
+| Backlog Item               | Atividade                                                     | Issue | Pontos | Responsável                           | Finalizada |
+|----------------------------|---------------------------------------------------------------|--------|--------|---------------------------------------|------------|
+| RF4 - Criação de Desafios  | Modelagem de dados do desafio                                 | #     | 5      | Felipe Lages                          | ⬜          |
+| RF4 - Criação de Desafios  | Endpoint de criação de desafio                                | #     | 3      | Yasmine Silva                         | ⬜          |
+| RF4 - Criação de Desafios  | Interface de criação de desafio                               | #     | 4      | Pedro Soares                          | ⬜          |
+| RF4 - Criação de Desafios  | Validação de campos                                           | #     | 3      | Pedro Soares                          | ⬜          |
+| RF4 - Criação de Desafios  | Integração front + back                                       | #     | 3      | Pedro & Yasmine                       | ⬜          |
+| RF4 - Criação de Desafios  | TDD da funcionalidade                                             | #     | 2      | Todos                                 | ⬜          |
+| RF5 - Participação         | Listagem de desafios disponíveis (Backend /GET)                        | #     | 3      | Yasmine Silva                         | ⬜          |
+| RF5 - Participação         | Interface para listar desafios                                | #     | 3      | Pedro Soares                          | ⬜          |
+| RF5 - Participação         | Tela de detalhes do desafio                                   | #     | 3      | Pedro Soares                          | ⬜          |
+| RF5 - Participação         | Endpoint para participar (POST)                         | #     | 3      | Yasmine Silva                         | ⬜          |
+| RF5 - Participação         | Feedback visual de participação                               | #     | 2      | Pedro Soares                          | ⬜          |
+| RF5 - Participação         | Integração front + back                                       | #     | 2      | Pedro & Yasmine                       | ⬜          |
+| RF5 - Participação         | TDD da funcionalidade                                  | #     | 2      | Todos                                   | ⬜          |
+| RF6 - Registro de Atividades | Model de atividades no banco                                | #     | 4      | Felipe Lages                          | ⬜          |
+| RF6 - Registro de Atividades | Endpoint de registro (POST)                                 | #     | 3      | Yasmine Silva                         | ⬜          |
+| RF6 - Registro de Atividades | Interface de postagem de atividade                          | #     | 3      | Pedro Soares                          | ⬜          |
+| RF6 - Registro de Atividades | Validação da atividade                                       | #     | 2      | Pedro Soares                          | ⬜          |
+| RF6 - Registro de Atividades | Integração front + back                                     | #     | 2      | Pedro & Yasmine                       | ⬜          |
+| RF6 - Registro de Atividades | TDD da funcionalidade                              | #     | 2      | Todos                                    | ⬜          |
+| RF7 - Histórico de Atividades | Endpoint para buscar histórico                             | #     | 2      | Yasmine Silva                         | ⬜          |
+| RF7 - Histórico de Atividades | Interface de histórico de atividades                       | #     | 3      | Pedro Soares                          | ⬜          |
+| RF7 - Histórico de Atividades | TDD da funcionalidade                                          | #     | 2      | Todos                                    | ⬜          |
+
+## 📊 Avaliação do Desempenho
+
+| Membro           | Desempenho                                   | Avaliação |
+|------------------|----------------------------------------------|-----------|
+| Yasmine Silva    | TBD                                          | -         |
+| Pedro Soares     | TBD                                          | -         |
+| Felipe Lages     | TBD                                          | -         |
+
+---
+
+## 🧾 Sprint Review
+
+### ✅ Planejado
+- Criação de desafios e visualização
+- Participação e inscrição em desafios
+- Registro de atividades com upload e comentários
+- Histórico de atividades
+
+### 🚀 Implementado
+(A ser preenchido ao fim da sprint)
+
+---
+
+## 🔄 Sprint Retrospective
+
+### 🛠 Problemas
+(A ser preenchido ao fim da sprint)
+
+### ✅ Ações para Melhoria
+(A ser preenchido ao fim da sprint)
