@@ -150,28 +150,28 @@ Serão desenvolvidos os seguintes requisitos funcionais:
 
 | Backlog Item               | Atividade                                                     | Issue | Pontos | Responsável                           | Finalizada |
 |----------------------------|---------------------------------------------------------------|--------|--------|---------------------------------------|------------|
-| RF4 - Criação de Desafios  | Modelagem de dados do desafio                                 | #     | 5      | Felipe Lages                          | ⬜          |
-| RF4 - Criação de Desafios  | Endpoint de criação de desafio                                | #     | 3      | Yasmine Silva                         | ⬜          |
-| RF4 - Criação de Desafios  | Interface de criação de desafio                               | #     | 4      | Pedro Soares                          | ⬜          |
-| RF4 - Criação de Desafios  | Validação de campos                                           | #     | 3      | Pedro Soares                          | ⬜          |
-| RF4 - Criação de Desafios  | Integração front + back                                       | #     | 3      | Pedro & Yasmine                       | ⬜          |
-| RF4 - Criação de Desafios  | TDD da funcionalidade                                             | #     | 2      | Todos                                 | ⬜          |
-| RF5 - Participação         | Listagem de desafios disponíveis (Backend /GET)                        | #     | 3      | Yasmine Silva                         | ⬜          |
-| RF5 - Participação         | Interface para listar desafios                                | #     | 3      | Pedro Soares                          | ⬜          |
-| RF5 - Participação         | Tela de detalhes do desafio                                   | #     | 3      | Pedro Soares                          | ⬜          |
-| RF5 - Participação         | Endpoint para participar (POST)                         | #     | 3      | Yasmine Silva                         | ⬜          |
-| RF5 - Participação         | Feedback visual de participação                               | #     | 2      | Pedro Soares                          | ⬜          |
-| RF5 - Participação         | Integração front + back                                       | #     | 2      | Pedro & Yasmine                       | ⬜          |
-| RF5 - Participação         | TDD da funcionalidade                                  | #     | 2      | Todos                                   | ⬜          |
-| RF6 - Registro de Atividades | Model de atividades no banco                                | #     | 4      | Felipe Lages                          | ⬜          |
-| RF6 - Registro de Atividades | Endpoint de registro (POST)                                 | #     | 3      | Yasmine Silva                         | ⬜          |
-| RF6 - Registro de Atividades | Interface de postagem de atividade                          | #     | 3      | Pedro Soares                          | ⬜          |
-| RF6 - Registro de Atividades | Validação da atividade                                       | #     | 2      | Pedro Soares                          | ⬜          |
-| RF6 - Registro de Atividades | Integração front + back                                     | #     | 2      | Pedro & Yasmine                       | ⬜          |
-| RF6 - Registro de Atividades | TDD da funcionalidade                              | #     | 2      | Todos                                    | ⬜          |
-| RF7 - Histórico de Atividades | Endpoint para buscar histórico                             | #     | 2      | Yasmine Silva                         | ⬜          |
-| RF7 - Histórico de Atividades | Interface de histórico de atividades                       | #     | 3      | Pedro Soares                          | ⬜          |
-| RF7 - Histórico de Atividades | TDD da funcionalidade                                          | #     | 2      | Todos                                    | ⬜          |
+| RF4 - Criação de Desafios  | Modelagem de dados do desafio                                 | [#52](https://github.com/ES2-UFPI/m-Gym/issues/52)     | 5      | Felipe Lages                          | ⬜          |
+| RF4 - Criação de Desafios  | Endpoint de criação de desafio                                | [#53](https://github.com/ES2-UFPI/m-Gym/issues/53)    | 3      | Yasmine Silva                         | ⬜          |
+| RF4 - Criação de Desafios  | Interface de criação de desafio                               | [#54](https://github.com/ES2-UFPI/m-Gym/issues/54)     | 4      | Pedro Soares                          | ⬜          |
+| RF4 - Criação de Desafios  | Validação de campos                                           | [#55](https://github.com/ES2-UFPI/m-Gym/issues/55)     | 3      | Pedro Soares                          | ⬜          |
+| RF4 - Criação de Desafios  | Integração front + back                                       | [#56](https://github.com/ES2-UFPI/m-Gym/issues/56)     | 3      | Pedro & Yasmine                       | ⬜          |
+| RF4 - Criação de Desafios  | TDD da funcionalidade                                             | [#57](https://github.com/ES2-UFPI/m-Gym/issues/57)     | 2      | Todos                                 | ⬜          |
+| RF5 - Participação         | Listagem de desafios disponíveis (Backend /GET)                        | [#58](https://github.com/ES2-UFPI/m-Gym/issues/58)     | 3      | Yasmine Silva                         | ⬜          |
+| RF5 - Participação         | Interface para listar desafios                                | [#59](https://github.com/ES2-UFPI/m-Gym/issues/59)     | 3      | Pedro Soares                          | ⬜          |
+| RF5 - Participação         | Tela de detalhes do desafio                                   | [#60](https://github.com/ES2-UFPI/m-Gym/issues/60)    | 3      | Pedro Soares                          | ⬜          |
+| RF5 - Participação         | Endpoint para participar (POST)                         | [#61](https://github.com/ES2-UFPI/m-Gym/issues/61)     | 3      | Yasmine Silva                         | ⬜          |
+| RF5 - Participação         | Feedback visual de participação                               | [#62](https://github.com/ES2-UFPI/m-Gym/issues/62)     | 2      | Pedro Soares                          | ⬜          |
+| RF5 - Participação         | Integração front + back                                       | [#63](https://github.com/ES2-UFPI/m-Gym/issues/63)    | 2      | Pedro & Yasmine                       | ⬜          |
+| RF5 - Participação         | TDD da funcionalidade                                  | [#64](https://github.com/ES2-UFPI/m-Gym/issues/64)     | 2      | Todos                                   | ⬜          |
+| RF6 - Registro de Atividades | Model de atividades no banco                                | [#65](https://github.com/ES2-UFPI/m-Gym/issues/65)     | 4      | Felipe Lages                          | ⬜          |
+| RF6 - Registro de Atividades | Endpoint de registro (POST)                                 | [#66](https://github.com/ES2-UFPI/m-Gym/issues/66)     | 3      | Yasmine Silva                         | ⬜          |
+| RF6 - Registro de Atividades | Interface de postagem de atividade                          | [#67](https://github.com/ES2-UFPI/m-Gym/issues/67)     | 3      | Pedro Soares                          | ⬜          |
+| RF6 - Registro de Atividades | Validação da atividade                                       | [#68](https://github.com/ES2-UFPI/m-Gym/issues/68)     | 2      | Pedro Soares                          | ⬜          |
+| RF6 - Registro de Atividades | Integração front + back                                     | [#69](https://github.com/ES2-UFPI/m-Gym/issues/69)     | 2      | Pedro & Yasmine                       | ⬜          |
+| RF6 - Registro de Atividades | TDD da funcionalidade                              | [#70](https://github.com/ES2-UFPI/m-Gym/issues/70)     | 2      | Todos                                    | ⬜          |
+| RF7 - Histórico de Atividades | Endpoint para buscar histórico                             | [#71](https://github.com/ES2-UFPI/m-Gym/issues/71)     | 2      | Yasmine Silva                         | ⬜          |
+| RF7 - Histórico de Atividades | Interface de histórico de atividades                       | [#72](https://github.com/ES2-UFPI/m-Gym/issues/72)     | 3      | Pedro Soares                          | ⬜          |
+| RF7 - Histórico de Atividades | TDD da funcionalidade                                          | [#73](https://github.com/ES2-UFPI/m-Gym/issues/73)     | 2      | Todos                                    | ⬜          |
 
 ## 📊 Avaliação do Desempenho
 
