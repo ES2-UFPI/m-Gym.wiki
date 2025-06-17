@@ -150,11 +150,11 @@ Serão desenvolvidos os seguintes requisitos funcionais:
 
 | Backlog Item               | Atividade                                                     | Issue | Pontos | Responsável                           | Finalizada |
 |----------------------------|---------------------------------------------------------------|--------|--------|---------------------------------------|------------|
-| RF4 - Criação de Desafios  | Modelagem de dados do desafio                                 | [#52](https://github.com/ES2-UFPI/m-Gym/issues/52)     | 5      | Felipe Lages                          | ⬜          |
-| RF4 - Criação de Desafios  | Endpoint de criação de desafio                                | [#53](https://github.com/ES2-UFPI/m-Gym/issues/53)    | 3      | Yasmine Silva                         | ⬜          |
-| RF4 - Criação de Desafios  | Interface de criação de desafio                               | [#54](https://github.com/ES2-UFPI/m-Gym/issues/54)     | 4      | Pedro Soares                          | ⬜          |
-| RF4 - Criação de Desafios  | Validação de campos                                           | [#55](https://github.com/ES2-UFPI/m-Gym/issues/55)     | 3      | Pedro Soares                          | ⬜          |
-| RF4 - Criação de Desafios  | Integração front + back                                       | [#56](https://github.com/ES2-UFPI/m-Gym/issues/56)     | 3      | Pedro & Yasmine                       | ⬜          |
+| RF4 - Criação de Desafios  | Modelagem de dados do desafio                                 | [#52](https://github.com/ES2-UFPI/m-Gym/issues/52)     | 5      | Felipe Lages                          | ✅          |
+| RF4 - Criação de Desafios  | Endpoint de criação de desafio                                | [#53](https://github.com/ES2-UFPI/m-Gym/issues/53)    | 3      | Yasmine Silva                         | ✅          |
+| RF4 - Criação de Desafios  | Interface de criação de desafio                               | [#54](https://github.com/ES2-UFPI/m-Gym/issues/54)     | 4      | Pedro Soares                          | ✅          |
+| RF4 - Criação de Desafios  | Validação de campos                                           | [#55](https://github.com/ES2-UFPI/m-Gym/issues/55)     | 3      | Pedro Soares                          | ✅          |
+| RF4 - Criação de Desafios  | Integração front + back                                       | [#56](https://github.com/ES2-UFPI/m-Gym/issues/56)     | 3      | Pedro & Yasmine                       | ✅          |
 | RF4 - Criação de Desafios  | TDD da funcionalidade                                             | [#57](https://github.com/ES2-UFPI/m-Gym/issues/57)     | 2      | Todos                                 | ⬜          |
 | RF5 - Participação         | Listagem de desafios disponíveis (Backend /GET)                        | [#58](https://github.com/ES2-UFPI/m-Gym/issues/58)     | 3      | Yasmine Silva                         | ⬜          |
 | RF5 - Participação         | Interface para listar desafios                                | [#59](https://github.com/ES2-UFPI/m-Gym/issues/59)     | 3      | Pedro Soares                          | ⬜          |
