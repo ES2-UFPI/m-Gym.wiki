@@ -155,31 +155,31 @@ Serão desenvolvidos os seguintes requisitos funcionais:
 | RF4 - Criação de Desafios  | Interface de criação de desafio                               | [#54](https://github.com/ES2-UFPI/m-Gym/issues/54)     | 4      | Pedro Soares                          | ✅          |
 | RF4 - Criação de Desafios  | Validação de campos                                           | [#55](https://github.com/ES2-UFPI/m-Gym/issues/55)     | 3      | Pedro Soares                          | ✅          |
 | RF4 - Criação de Desafios  | Integração front + back                                       | [#56](https://github.com/ES2-UFPI/m-Gym/issues/56)     | 3      | Pedro & Yasmine                       | ✅          |
-| RF4 - Criação de Desafios  | TDD da funcionalidade                                             | [#57](https://github.com/ES2-UFPI/m-Gym/issues/57)     | 2      | Todos                                 | ⬜          |
+| RF4 - Criação de Desafios  | TDD da funcionalidade                                             | [#57](https://github.com/ES2-UFPI/m-Gym/issues/57)     | 2      | Todos                                 | ✅          |
 | RF5 - Participação         | Listagem de desafios disponíveis (Backend /GET)                        | [#58](https://github.com/ES2-UFPI/m-Gym/issues/58)     | 3      | Yasmine Silva                         | ✅          |
 | RF5 - Participação         | Interface para listar desafios                                | [#59](https://github.com/ES2-UFPI/m-Gym/issues/59)     | 3      | Pedro Soares                          | ✅          |
 | RF5 - Participação         | Tela de detalhes do desafio                                   | [#60](https://github.com/ES2-UFPI/m-Gym/issues/60)    | 3      | Pedro Soares                          | ✅          |
 | RF5 - Participação         | Endpoint para participar (POST)                         | [#61](https://github.com/ES2-UFPI/m-Gym/issues/61)     | 3      | Yasmine Silva                         | ✅          |
 | RF5 - Participação         | Feedback visual de participação                               | [#62](https://github.com/ES2-UFPI/m-Gym/issues/62)     | 2      | Pedro Soares                          | ✅          |
 | RF5 - Participação         | Integração front + back                                       | [#63](https://github.com/ES2-UFPI/m-Gym/issues/63)    | 2      | Pedro & Yasmine                       | ✅          |
-| RF5 - Participação         | TDD da funcionalidade                                  | [#64](https://github.com/ES2-UFPI/m-Gym/issues/64)     | 2      | Todos                                   | ⬜          |
+| RF5 - Participação         | TDD da funcionalidade                                  | [#64](https://github.com/ES2-UFPI/m-Gym/issues/64)     | 2      | Todos                                   | ✅          |
 | RF6 - Registro de Atividades | Model de atividades no banco                                | [#65](https://github.com/ES2-UFPI/m-Gym/issues/65)     | 4      | Felipe Lages                          | ✅          |
 | RF6 - Registro de Atividades | Endpoint de registro (POST)                                 | [#66](https://github.com/ES2-UFPI/m-Gym/issues/66)     | 3      | Yasmine Silva                         | ✅          |
-| RF6 - Registro de Atividades | Interface de postagem de atividade                          | [#67](https://github.com/ES2-UFPI/m-Gym/issues/67)     | 3      | Pedro Soares                          | ⬜          |
-| RF6 - Registro de Atividades | Validação da atividade                                       | [#68](https://github.com/ES2-UFPI/m-Gym/issues/68)     | 2      | Pedro Soares                          | ⬜          |
-| RF6 - Registro de Atividades | Integração front + back                                     | [#69](https://github.com/ES2-UFPI/m-Gym/issues/69)     | 2      | Pedro & Yasmine                       | ⬜          |
-| RF6 - Registro de Atividades | TDD da funcionalidade                              | [#70](https://github.com/ES2-UFPI/m-Gym/issues/70)     | 2      | Todos                                    | ⬜          |
-| RF7 - Histórico de Atividades | Endpoint para buscar histórico                             | [#71](https://github.com/ES2-UFPI/m-Gym/issues/71)     | 2      | Yasmine Silva                         | ⬜          |
-| RF7 - Histórico de Atividades | Interface de histórico de atividades                       | [#72](https://github.com/ES2-UFPI/m-Gym/issues/72)     | 3      | Pedro Soares                          | ⬜          |
-| RF7 - Histórico de Atividades | TDD da funcionalidade                                          | [#73](https://github.com/ES2-UFPI/m-Gym/issues/73)     | 2      | Todos                                    | ⬜          |
+| RF6 - Registro de Atividades | Interface de postagem de atividade                          | [#67](https://github.com/ES2-UFPI/m-Gym/issues/67)     | 3      | Pedro Soares                          | ✅          |
+| RF6 - Registro de Atividades | Validação da atividade                                       | [#68](https://github.com/ES2-UFPI/m-Gym/issues/68)     | 2      | Pedro Soares                          | ✅          |
+| RF6 - Registro de Atividades | Integração front + back                                     | [#69](https://github.com/ES2-UFPI/m-Gym/issues/69)     | 2      | Pedro & Yasmine                       | ✅          |
+| RF6 - Registro de Atividades | TDD da funcionalidade                              | [#70](https://github.com/ES2-UFPI/m-Gym/issues/70)     | 2      | Todos                                    | ✅          |
+| RF7 - Histórico de Atividades | Endpoint para buscar histórico                             | [#71](https://github.com/ES2-UFPI/m-Gym/issues/71)     | 2      | Yasmine Silva                         | ✅          |
+| RF7 - Histórico de Atividades | Interface de histórico de atividades                       | [#72](https://github.com/ES2-UFPI/m-Gym/issues/72)     | 3      | Pedro Soares                          | ✅          |
+| RF7 - Histórico de Atividades | TDD da funcionalidade                                          | [#73](https://github.com/ES2-UFPI/m-Gym/issues/73)     | 2      | Todos                                    | ✅          |
 
 ## 📊 Avaliação do Desempenho
 
-| Membro           | Desempenho                                   | Avaliação |
-|------------------|----------------------------------------------|-----------|
-| Yasmine Silva    | TBD                                          | -         |
-| Pedro Soares     | TBD                                          | -         |
-| Felipe Lages     | TBD                                          | -         |
+| Membro           | Desempenho                                                                                     | Avaliação |
+|------------------|------------------------------------------------------------------------------------------------|-----------|
+| Yasmine Silva    | Implementou rotas críticas de backend (criação de desafios, registro de atividades, histórico) e participou da integração, além de desenvolver o TDD do backend | 1.0       |
+| Pedro Soares     | Desenvolveu interfaces para desafios e atividades, realizou integração com backend e validações | 1.0       |
+| Felipe Lages     | Responsável pelos modelos de banco e validações no backend                                     | 1.0       |
 
 ---
 
@@ -192,14 +192,24 @@ Serão desenvolvidos os seguintes requisitos funcionais:
 - Histórico de atividades
 
 ### 🚀 Implementado
-(A ser preenchido ao fim da sprint)
+-  Modelagem e criação dos endpoints de *desafios* (POST, GET)
+-  Interface de criação e visualização de desafios no frontend
+-  Endpoint e interface para *participação em desafios* (inscrição do usuário)
+-  Registro de atividades físicas com upload de imagem e campos de comentário
+-  Interface de postagem de atividade 
+-  Integração da funcionalidade de atividades 
+-  Endpoint para consulta de *histórico de atividades concluídas*
+-  Interface de histórico e testes automatizados
 
 ---
 
 ## 🔄 Sprint Retrospective
 
 ### 🛠 Problemas
-(A ser preenchido ao fim da sprint)
+- Integração entre backend e frontend apresentou desafios (principalmente upload de imagem)
+- Algumas tarefas de frontend foram iniciadas tardiamente, gerando sobrecarga próxima ao fim da sprint
 
 ### ✅ Ações para Melhoria
-(A ser preenchido ao fim da sprint)
+- Realizar *pull requests* menores e frequentes para facilitar revisão de código
+- Iniciar o desenvolvimento de testes assim que os modelos e rotas forem definidos
+- Estabelecer encontros rápidos diários para acompanhamento (mesmo que assíncronos)
