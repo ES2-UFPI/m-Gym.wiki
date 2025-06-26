@@ -133,7 +133,7 @@ As tarefas foram registradas como **issues no GitHub** e associadas ao **quadro 
 
 | Papel                 | Nome                        |
 |-----------------------|-----------------------------|
-| Desenvolvedor e Revisor | [Yasmine Silva](https://github.com/yasmineecosta) |
+| Desenvolvedor e Revisor | [Yasmine Silva](https://github.com/yasmineecosta)
 | Desenvolvedor e Revisor | [Pedro Soares](https://github.com/pedroFeitosaSoares) |
 | Desenvolvedor e Revisor | [Felipe Lages](https://github.com/Felps-LDL) |
 
@@ -175,11 +175,12 @@ Serão desenvolvidos os seguintes requisitos funcionais:
 
 ## 📊 Avaliação do Desempenho
 
-| Membro           | Desempenho                                                                                     | Avaliação |
-|------------------|------------------------------------------------------------------------------------------------|-----------|
-| Yasmine Silva    | Implementou rotas críticas de backend (criação de desafios, registro de atividades, histórico) e participou da integração, além de desenvolver o TDD do backend | 1.0       |
-| Pedro Soares     | Desenvolveu interfaces para desafios e atividades, realizou integração com backend e validações | 1.0       |
-| Felipe Lages     | Responsável pelos modelos de banco e validações no backend                                     | 1.0       |
+| Membro         | Desempenho                                                                                                                                  | Avaliação | Commit |
+|----------------|---------------------------------------------------------------------------------------------------------------------------------------------|-----------|--------|
+| Yasmine Silva  | Implementou rotas críticas de backend (criação de desafios, registro de atividades, histórico) e participou da integração, além de desenvolver o TDD do backend | 1.0       | [#1Commit](https://github.com/ES2-UFPI/m-Gym/commit/3a6344d9f4bdbbc26cfa749e0be72e28e4a02572) |
+| Pedro Soares   | Desenvolveu interfaces para desafios e atividades, realizou integração com backend e validações                                            | 1.0       | [#2Commit](https://github.com/ES2-UFPI/m-Gym/commit/e5d4152871e9e002e5d61ce89be63ad3ab5dbc4b) |
+| Felipe Lages   | Responsável pelos modelos de banco e validações no backend                                                                                 | 1.0       | [#3Commit](https://github.com/ES2-UFPI/m-Gym/commit/ca63346061556be27cbef1dc211da7e2814e223d) |
+
 
 ---
 
